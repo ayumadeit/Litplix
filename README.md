@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="LITPLIX Logo" width="400" />
+</p>
+
 # LITPLIX — Don't Build Blind. 🔥
 
 > **Discover winning ideas. Understand great builds. Create something extraordinary.**
