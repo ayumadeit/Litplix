@@ -46,3 +46,10 @@ The idea is simple: before spending hours brainstorming what to build at your ne
 LITPLIX aims to become a community-driven library of hackathon-winning projects where great builds don't just disappear after the competition ends—instead, they become inspiration for the next generation of builders.
 
 > **In one sentence:** LITPLIX helps you learn from yesterday's winners to become tomorrow's builder.
+
+---
+
+## ?? Contributing
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md) before getting started.
+
