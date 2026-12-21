@@ -53,3 +53,10 @@ LITPLIX aims to become a community-driven library of hackathon-winning projects 
 
 Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md) before getting started.
 
+
+## ?? More Info
+
+- [Roadmap](ROADMAP.md)
+- [FAQ](FAQ.md)
+- [Changelog](CHANGELOG.md)
+
