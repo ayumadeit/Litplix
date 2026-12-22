@@ -1,4 +1,4 @@
-﻿name: Docs Check
+name: Docs Check
 
 on:
   push:
@@ -10,6 +10,6 @@ jobs:
   verify-docs:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Check README exists
         run: test -f README.md
